@@ -20,9 +20,6 @@ The source files above are part of the user's existing working project and shoul
 - Extractor: non-overlapping pairs; `01 -> 0`, `10 -> 1`, `00` and `11` discarded.
 - Statistical tests: empirical Shannon entropy, Pearson chi-square goodness-of-fit against equal zero/one proportions, and Wald–Wolfowitz runs test.
 
-## Latest observed results
-See `results/experiment_summary.csv` and the PNG figures. These are one experimental run and will vary between executions.
-
 ## Interpretation cautions
 - A p-value above 0.05 means the test did not detect a statistically significant departure under its assumptions; it does not prove randomness.
 - Shannon entropy computed from the observed zero/one frequency measures marginal balance, not serial independence or cryptographic unpredictability.
